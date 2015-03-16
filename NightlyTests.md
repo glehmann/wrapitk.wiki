@@ -6,7 +6,7 @@ Testing frequently WrapITK on as much configurations as possible is the best way
 
 WrapITK can use the same test infrastructure than ITK to run nightly tests in a quite easy way. At the time of the writing, 6 builds are submitted nightly to the ITK dashboard. From the perspective of a maintainer of a nightly test build, it is the best way to ensure that WrapITK runs on its host, with the options he use.
 
-Because WrapITKÂ developments and bug fixes are closely related to ITK ones, testing the last version of WrapITK from the subversion repository implies to use the last version of ITK from CVSÂ repository. The easiest way to go is to set up both ITK and WrapITK nightly builds, and to use ITK build to build WrapITK. 
+Because WrapITK developments and bug fixes are closely related to ITK ones, testing the last version of WrapITK from the subversion repository implies to use the last version of ITK from CVS repository. The easiest way to go is to set up both ITK and WrapITK nightly builds, and to use ITK build to build WrapITK. 
 
 = Requirements =
 
@@ -66,7 +66,7 @@ cmake ..
 
 A few configuration parameters are important:
  * SITE - the name of your build host
- * BUILDNAME - the name of the build is used to describe in a very short way the configuration used for your build. It must begin with "WrapITK", to be able to find WrapITK builds easily on the ITKÂ dashboard. For example, "WrapITK-Darwin-c++-4.2" is a WrapITK build on Mac OS X with gcc 4.2.
+ * BUILDNAME - the name of the build is used to describe in a very short way the configuration used for your build. It must begin with "WrapITK", to be able to find WrapITK builds easily on the ITK dashboard. For example, "WrapITK-Darwin-c++-4.2" is a WrapITK build on Mac OS X with gcc 4.2.
  * ITK_DIR - the ITK directory to use to build WrapITK. It must be the build directory of a nightly updated ITK, like the one you've just set up in the previous section.
 
 Using ccache both for c++, with in the same way than with ITK, and for other cachable outputs within WrapITK (gccxml and swig) can highly reduce the rebuild time. To use is for WrapITK non C++ files, simply turn WRAP_ITK_USE_CCACHE on.
@@ -122,6 +122,6 @@ Here are a few example of ressource usage on different hosts:
     * ITK: ~2.5 hours, 2.23 GB
     * WrapITK: ~12 hours, 1.93 GB
 
- * cmac.jouy.inra.fr - iMac 20â€³, Core 2 duo 2.4 GHz, 2 GB of RAM, Mac OS X 10.5, Release build, Java/Python/Tcl on, all other options to default
+ * cmac.jouy.inra.fr - iMac 20″, Core 2 duo 2.4 GHz, 2 GB of RAM, Mac OS X 10.5, Release build, Java/Python/Tcl on, all other options to default
     * ITK: ~1 hour, 1.1 GB
     * WrapITK: ~5 hours, 3.6 GB
